@@ -40,7 +40,6 @@ async function registerUser(req, res) {
         user: {
             username,
             email,
-            password,
             role
         }
     })
